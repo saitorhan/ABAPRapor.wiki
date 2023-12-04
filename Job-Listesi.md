@@ -16,7 +16,7 @@ Listeye gelen job listesi sadece durumu release olan ve çalışma zamanını be
 
 Raporda yer alan Step no kolonu da bir job içerisinde birden fazla adım olması durumunda adım numarasını ifade eder.
 
-### Bu Sayfaya Özel Udemy İndirim Kuponları
+### Udemy İndirim Kuponları
 * SAP ABAP eğitimime indirimli kaydolmak için aşağıdaki linki kullanabilirsiniz:
 > https://www.udemy.com/course/sapabapprogramlama/?couponCode=GITHUBOZEL
 
