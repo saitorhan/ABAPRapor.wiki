@@ -13,3 +13,5 @@ SAP sistemimizde job sayıları arttıkça bunun takibi zorlaşmaktadır. Repoda
 * Backgroung User: Jobın çalıştırılmasında yetkisinin kullanıldığı kullanıcı
 
 Listeye gelen job listesi sadece durumu release olan ve çalışma zamanını bekleyen joblardır. Rapor sonucunda görünen zamanlar da önümüzdeki ilk çalışma zamnını ifade eder.
+
+Raporda yer alan Step no kolonu da bir job içerisinde birden fazla adım olması durumunda adım numarasını ifade eder.
