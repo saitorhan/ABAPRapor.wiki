@@ -15,3 +15,10 @@ SAP sistemimizde job sayıları arttıkça bunun takibi zorlaşmaktadır. Repoda
 Listeye gelen job listesi sadece durumu release olan ve çalışma zamanını bekleyen joblardır. Rapor sonucunda görünen zamanlar da önümüzdeki ilk çalışma zamnını ifade eder.
 
 Raporda yer alan Step no kolonu da bir job içerisinde birden fazla adım olması durumunda adım numarasını ifade eder.
+
+### Bu Sayfaya Özel Udemy İndirim Kuponları
+* SAP ABAP eğitimime indirimli kaydolmak için aşağıdaki linki kullanabilirsiniz:
+> https://www.udemy.com/course/sapabapprogramlama/?couponCode=GITHUBOZEL
+
+* SAP BASIS eğitimime indirimli kaydolmak için aşağıdaki linki kullanabilirsiniz.
+> https://www.udemy.com/course/sap-basis-egitimi/?couponCode=GITHUBOZEL
